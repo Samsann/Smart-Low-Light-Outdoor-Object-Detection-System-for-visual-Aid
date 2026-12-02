@@ -1,0 +1,17 @@
+train: /content/drive/MyDrive/YoloFinetuning/dataset/images/train
+val: /content/drive/MyDrive/YoloFinetuning/dataset/images/val
+nc: 12
+
+names:
+  0: Car
+  1: Motorbike
+  2: People
+  3: Cup
+  4: Bus
+  5: Cat
+  6: Dog
+  7: Table
+  8: Chair
+  9: Bicycle
+  10: Bottle
+  11: Boat
